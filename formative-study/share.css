@@ -1,0 +1,15 @@
+.share main{max-width:1500px;margin:0 auto;padding:18px 20px 60px}
+.share-gate{max-width:360px;margin:12vh auto;display:grid;gap:10px;background:#fff;border:1px solid var(--border);border-radius:10px;padding:24px}
+.share-gate h1{font-size:18px;margin:0}.share-gate input{border:1px solid var(--border);border-radius:6px;padding:8px 10px;font-size:14px}
+.share-gate button{padding:8px 12px;border-radius:6px;border:0;background:#111;color:#fff;font-size:14px}.share-gate button:disabled{opacity:.5}
+.share-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:12px;position:sticky;top:var(--header-h,56px);z-index:5;background:#f7f7f7;padding:6px 0}
+.share-user{font-size:15px;margin:22px 0 6px}
+.share-built{margin-left:auto}
+.compact-case.focused{outline:2px solid #111}
+.share-shots{display:flex;gap:6px;overflow-x:auto;margin-top:6px}
+.share-shots a{flex:none;display:grid;gap:2px;font-size:10px;color:var(--muted);text-decoration:none}.share-shots img{height:90px;border-radius:4px;background:#eee}
+.compact-case:not(.expanded) .share-shots{display:none}
+/* Read only: the Analysis keeps its views, without anything that edits. */
+.share .ana-toolbar-end,.share .ana-toolbar-row>.ana-seg:first-child,.share .ana-newtag,.share .ana-add,.share .danger-link,.share .ana-tag-actions,.share .ana-layer>button.secondary,.share .ana-dimcard-head .ana-select{display:none!important}
+.share .ana-codebook input,.share .ana-codebook textarea,.share .ana-td-dim{pointer-events:none}
+.share .ana-td-dim:hover{background:none}
